@@ -205,3 +205,17 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+
+# Local data artifacts
+      data/
+      *.csv
+      *.parquet
+      *.json
+      *.gz
+      
+# docker compose
+docker-compose.yml
+
+.python-version
